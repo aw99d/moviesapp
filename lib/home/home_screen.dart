@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {
-static const String routeName = 'home-screen';
+  static const String routeName = 'home-screen';
 
   @override
   Widget build(BuildContext context) {
-    return Column(children: [],);
+    return Scaffold(
+      appBar: AppBar(title: Text('Movies App')),
+      body: Center(child: Text('Welcome to the Movies App!')),
+    );
   }
 }

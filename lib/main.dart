@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:moviesapp/home/home_screen.dart';
 
 void main() {
-  runApp( MoviesApp());
+  runApp(MoviesApp());
 }
 
 class MoviesApp extends StatelessWidget {
@@ -10,10 +10,10 @@ class MoviesApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(debugShowCheckedModeBanner: false,
-    routes: {
-      HomeScreen.routeName:(_)=> HomeScreen()
-    },
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      routes: {HomeScreen.routeName: (_) => HomeScreen()},
+      initialRoute: HomeScreen.routeName,
     );
   }
 }
