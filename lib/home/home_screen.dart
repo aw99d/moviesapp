@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {
-static const String routeName = 'home-screen';
+  static const String routeName = 'home-screen';
 
   @override
   Widget build(BuildContext context) {
-    return Column(children: [],);
+    return Column(children: [Text('Home Screen')]);
   }
 }
